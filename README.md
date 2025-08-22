@@ -37,7 +37,8 @@ To explore the project, train the model, or run the Streamlit application on you
 1.  **Clone the Repository:**
     Start by cloning the entire project repository from GitHub to your local machine:
     ```bash
-    git clone [https://github.com/Mannienox/Maize_Disease_Prediction_Using_Transfer_Learning_Techniques](https://github.com/Mannienox/Maize_Disease_Prediction_Using_Transfer_Learning_Techniques)
+    git clone [https://github.com/Sadis7/Maize-Leaf-Detection-App]
+    (https://github.com/Sadis7/Maize-Leaf-Detection-App)
     cd Maize_Disease_Prediction_Using_Transfer_Learning_Techniques
     ```
 
@@ -150,19 +151,19 @@ The repository is organized as follows:
 
 ## Group Members
 
-This project was developed as a collaborative effort by the following members from Arewa Data Science Academy's Deep Learning Cohort 2.0:
+This project was developed as a collaborative effort by the following members from Computer Science Department:
 
--   Khadijah Sani-Musa
--   Abdulazeez Ahmad
+-   Abdulrahman Ja'afar Aminu
+-   Halima Ahmad
 -   Ibrahim Manasseh
--   Ibrahim Hamza Maishanu
+-   Ibrahim Sadisu
 
 ## Contact
-mannienokson@gmail.com
+ibrahimsadiskasim@gmail.com
 
 ## Acknowledgements
 
-We extend our sincere gratitude to the **Arewa Data Science Academy** for providing the invaluable Deep Learning Fellowship Cohort 2.0, equipping us with the knowledge and support necessary to complete this project. Special thanks to the mentors and the vibrant community for their guidance and encouragement.
+We extend our sincere gratitude to the **Kaduna State University** for providing the invaluable Deep Learning Fellowship Cohort 2.0, equipping us with the knowledge and support necessary to complete this project. Special thanks to the mentors and the vibrant community for their guidance and encouragement.
 
 ---
 "# Maize-Leaf-Detection-App" 
